@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+    />
+    <title>Document</title>
+  </head>
+  <body class="bg-gray-900 text-white font-sans">
+    <nav
+      class="bg-slate-950 text-white px-8 py- flex items-center justify-between sticky top-0 z-50"
+    >
+      <!-- Left: Logo -->
+      <div class="flex items-center space-x-2">
+        <!-- Replace with actual logo image -->
+        <img
+          src="images/YTS_logo.png"
+          alt="Movies Anywhere Logo"
+          class="h-20 w-auto"
+        />
+      </div>
+
+      <!-- Center: Navigation Links -->
+      <div class="flex space-x-6">
+        <a
+          href="#"
+          class="hover:border-b-2 hover:text-green-400 border-green-500"
+          >Home</a
+        >
+
+        <a
+          href="#"
+          class="hover:border-b-2 hover:text-green-400 border-green-500"
+          >Trending</a
+        >
+
+        <a
+          href="#"
+          class="hover:border-b-2 hover:text-green-400 border-green-500"
+          >Browse Movies</a
+        >
+      </div>
+
+      <div class="flex items-center space-x-4">
+        <!-- Search Icon -->
+        <input
+          class="bg-white text-md rounded-md p-2 text-[#000000]"
+          type=" text"
+          placeholder="search any movie"
+        />
+      </div>
+    </nav>
+    <!-- Container -->
+    <div class="max-w-6xl mx-auto p-6">
+      <!-- Movie Section -->
+      <div class="flex flex-col md:flex-row gap-8">
+        <!-- Poster -->
+        <div class="shrink-0">
+          <img id="img"
+            src=""
+            alt="Corrida dos Bichos Poster"
+            class="rounded-lg shadow-lg w-64 md:w-72"
+          />
+        </div>
+
+        <!-- Details -->
+        <div class="flex-1 space-y-4">
+          <h1 id="title" class="text-3xl font-bold"></h1>
+          <p id="Year" class="text-gray-400">
+            Year: <span class="text-white">2026</span>
+          </p>
+
+          <p id="genres" class="text-gray-400">
+            Genres:
+            <span class="text-white"
+              ></span
+            >
+          </p>
+          <p class="text-gray-400">
+            Available in:
+            <span class="text-white"
+              >720p.web, 1080p.web (WEB: same quality as BluRay)</span
+            >
+          </p>
+          <p  class="text-gray-400">
+            IMDb Rating:
+            <span id="Rating" class="text-yellow-400 font-semibold">6.9 / 10</span>
+          </p>
+          <p class="text-gray-400">Likes: <span class="text-white">0</span></p>
+
+          <!-- Buttons -->
+          <div class="flex gap-4">
+            <button
+              class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-md"
+            >
+              Download Subtitles
+            </button>
+            <button
+              class="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded-md"
+            >
+              Download
+            </button>
+          </div>
+
+          <!-- Tags -->
+          <div class="flex flex-wrap gap-2 mt-4">
+            <span class="bg-gray-800 px-3 py-1 rounded-full text-sm"
+              >Action</span
+            >
+            <span class="bg-gray-800 px-3 py-1 rounded-full text-sm"
+              >Adventure</span
+            >
+            <span class="bg-gray-800 px-3 py-1 rounded-full text-sm"
+              >Crime</span
+            >
+            <span class="bg-gray-800 px-3 py-1 rounded-full text-sm"
+              >Sci-Fi</span
+            >
+            <span class="bg-gray-800 px-3 py-1 rounded-full text-sm"
+              >Thriller</span
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- Similar Movies -->
+      <div class="mt-10">
+        <h2 class="text-2xl font-semibold mb-4">Similar Movies</h2>
+        <div id="MovieCard" class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div>
+            <img
+              src="images/medium-cover 1.jpg"
+              alt="Death Race 2"
+              class="rounded-lg shadow-md"
+            />
+            <p class="mt-2 text-center">Death Race 2</p>
+          </div>
+         
+        </div>
+      </div>
+    </div>
+
+    <!-- Movie Detail Section -->
+    <div class="max-w-6xl mx-auto p-6">
+      <div class="shadow-lg rounded-lg p-6">
+        <div class="grid md:grid-cols-3 gap-4 mb-6 w-4xl">
+          <img
+            src="images/large-screenshot1 (1).jpg"
+            alt="Trailer"
+            class="rounded-lg shadow"
+          />
+          <img
+            src="images/large-screenshot1.jpg"
+            alt="Annapurna Pictures"
+            class="rounded-lg shadow"
+          />
+          <img
+            src="images/large-screenshot2.jpg"
+            alt="Auditorium"
+            class="rounded-lg shadow"
+          />
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="text-white p-6 rounded-lg shadow-lg grid grid-cols-1 md:grid-cols-2 gap-8"
+    >
+      <!-- Plot Summary -->
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Plot Summary</h3>
+        <p class="text-gray-300">
+          Joe and Angela’s marriage is on thin ice. When they invite their
+          enigmatic upstairs neighbors for a dinner party, the night spirals
+          into unexpected places.
+        </p>
+      </div>
+
+      <!-- Director & Cast -->
+      <div>
+        <h3 class="text-xl font-semibold mb-2">Director</h3>
+        <p class="text-gray-300 mb-6">[Director’s Name Here]</p>
+
+        <h3 class="text-xl font-semibold mb-2">Top Cast</h3>
+        <ul class="space-y-4">
+          <li class="flex items-center space-x-3 border-b-5px border-gray-300">
+            <img
+              src="images/nm0001570.jpg"
+              alt="Olivia Wilde"
+              class="w-12 h-12 rounded-full object-cover"
+            />
+            <span><span class="font-bold">Olivia Wilde</span> as Angela</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <img
+              src="images/nm0004851.jpg"
+              n.
+              alt="Edward Norton"
+              class="w-12 h-12 rounded-full object-cover"
+            />
+            <span><span class="font-bold">Edward Norton</span> as Hawk</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <img
+              src="images/nm0736622.jpg"
+              alt="Seth Rogen"
+              class="w-12 h-12 rounded-full object-cover"
+            />
+            <span><span class="font-bold">Seth Rogen</span> as Joe</span>
+          </li>
+          <li class="flex items-center space-x-3">
+            <img
+              src="images/nm1312575.jpg"
+              alt="Penélope Cruz"
+              class="w-12 h-12 rounded-full object-cover"
+            />
+            <span><span class="font-bold">Penélope Cruz</span> as Piña</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center p-4 m-6">
+      <p>&copy; 2026 YTS Movies. All rights reserved.</p>
+    </footer>
+
+    <script src="detail.js"></script>
+  </body>
+</html>
